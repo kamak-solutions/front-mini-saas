@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 
-const API_URL = 'http://localhost:3000';
+const API_URL = 'https://mini-saas-api-1.onrender.com';
 
 function App() {
   const [email, setEmail] = useState('');
